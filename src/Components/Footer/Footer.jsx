@@ -12,17 +12,6 @@ const Footer = () => {
               color="light"
               floating
               className="m-1"
-              href="https://www.facebook.com/peeyush.mohapatra.1/"
-              role="button"
-            >
-              <MDBIcon fab icon="facebook-f" />
-            </MDBBtn>
-
-            <MDBBtn
-              outline
-              color="light"
-              floating
-              className="m-1"
               href="https://mail.google.com/mail/u/0/#inbox"
               role="button"
             >
