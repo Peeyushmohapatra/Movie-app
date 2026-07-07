@@ -24,7 +24,7 @@ const Cast = () => {
                     <Stack direction="column" spacing={1}>
                     <Chip color="success" label={!people.name ? "N/A" : people.name} variant="outlined" />
                     <Chip color="success" label={!people.character ? "N/A" : people.character} variant="outlined" />
-                    <Chip color="success" label={people.gender == 1 ? "Female" : "Male"} variant="outlined" />
+                    <Chip color="success" label={people.gender === 1 ? "Female" : "Male"} variant="outlined" />
                      </Stack>
                     {/* <span className="span">{people.name}</span> */}
                 </div>
@@ -43,7 +43,7 @@ const Cast = () => {
             </div>
             <p>{item.name}</p>
             <p>{item.character}</p>
-            <p>{item.gender == 1 ? "Female" : "Male"}</p>
+            <p>{item.gender === 1 ? "Female" : "Male"}</p>
             </div>
       )
     })}
